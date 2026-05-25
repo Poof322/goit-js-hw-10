@@ -17,3 +17,24 @@
   transform: scale(1.06);
   color: #747bff;
 }
+
+.timer {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.value {
+  font-size: 40px;
+}
+
+.label {
+  font-size: 14px;
+  text-transform: uppercase;
+}
